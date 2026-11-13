@@ -1,14 +1,11 @@
 
 classdef AerodynamicGPRBaseline < handle
-    % AerodynamicGPRBaseline
-    %
+
     % Gaussian Process Regression surrogate for
-    % hypersonic aerodynamic lift and drag coefficients.
-    %
+    % hypersonic aerodynamic lift and drag coefficients
     % Inputs:
     %   Mach     - Mach number
     %   alphaDeg - Angle of attack in degrees
-    %
     % Outputs:
     %   CL      - Lift coefficient
     %   CD      - Drag coefficient
