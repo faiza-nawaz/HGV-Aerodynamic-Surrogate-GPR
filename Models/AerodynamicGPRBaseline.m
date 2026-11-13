@@ -14,7 +14,6 @@ classdef AerodynamicGPRBaseline < handle
     %   CD      - Drag coefficient
     %   sigmaCL - Predictive standard deviation of CL
     %   sigmaCD - Predictive standard deviation of CD
-    %
     % Separate models are trained for CAV-L and CAV-H.
 
     properties
