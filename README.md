@@ -58,8 +58,5 @@ Detailed execution instructions, dataset provenance, and experiment configuratio
 
 **Active research development.**
 
-Current results are based on the implemented models and internal computational evaluations. Independent physical validation and broader generalization assessments remain future research activities.
+Current results are based on the implemented models and internal computational evaluations. 
 
-## License
-
-No open-source license has been assigned. All rights reserved unless otherwise specified.
