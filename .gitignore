@@ -1,0 +1,20 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*~
+slprj/
+codegen/
+
+# MATLAB Drive and Mac metadata
+.MATLABDriveTag
+.DS_Store
+__MACOSX/
+._*
+
+# Backup files
+*_BACKUP/
+*.bak
+.metadata/
+
+# Large generated PDF
+Fig1_AerodynamicSurrogateSurfaces.pdf
