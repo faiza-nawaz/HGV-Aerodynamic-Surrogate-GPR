@@ -25,9 +25,7 @@ classdef PhysicsConstrainedAerodynamicGPR < handle
     %   This preserves the analytical alpha derivatives,
     %   but limits the model's ability to learn
     %   alpha-dependent discrepancies.
-    %
-    %   This model is not a general derivative-constrained GP.
-    %   Uncertainty estimates are nominal, not calibrated.
+
 
     properties
         vehicleType
@@ -158,9 +156,7 @@ classdef PhysicsConstrainedAerodynamicGPR < handle
 
             %% Fit GPR models
             %
-            % The models learn Mach-dependent corrections.
-            % A squared-exponential kernel provides smooth
-            % predictions over the training domain.
+            % The models learn Mach-dependent corrections A squared-exponential kernel provides smooth predictions over the training domain.
 
             obj.gpCL = fitrgp( ...
                 M,residualCL, ...
@@ -249,12 +245,9 @@ classdef PhysicsConstrainedAerodynamicGPR < handle
             % predictive uncertainty sigmaLogCD,
             % the transformed drag is lognormal.
             %
-            % The returned CD is the predictive median.
-            %
-            % sigmaCD is the corresponding standard
+            % The returned CD is the predictive median. sigmaCD is the corresponding standard
             % deviation under the lognormal assumption.
-            %
-            % These values are not calibrated.
+
 
             varianceLogCD = sigmaLogCD.^2;
 

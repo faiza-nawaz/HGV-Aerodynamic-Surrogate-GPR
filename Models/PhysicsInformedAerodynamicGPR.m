@@ -1,10 +1,5 @@
 
 classdef PhysicsInformedAerodynamicGPR < handle
-    % PhysicsInformedAerodynamicGPR
-    %
-    % Physics-informed residual Gaussian Process Regression
-    % for hypersonic aerodynamic coefficient modeling.
-    %
     % Inputs:
     %   Mach     - Mach number
     %   alphaDeg - Angle of attack in degrees
@@ -16,7 +11,7 @@ classdef PhysicsInformedAerodynamicGPR < handle
     %
     % The model combines published analytical aerodynamic
     % relationships with learned GPR residual corrections.
-    %
+ 
     % CAV-L and CAV-H are modeled independently.
 
     properties

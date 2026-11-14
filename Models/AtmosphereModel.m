@@ -1,11 +1,7 @@
 classdef AtmosphereModel
     % U.S. Standard Atmosphere 1976, geopotential altitude convention.
-    %
-    % INPUT:
     %   altitude - geopotential altitude (m), scalar or array
     %   Valid range: 0 to 84852 m
-    %
-    % OUTPUT:
     %   temperature       (K)
     %   pressure          (Pa)
     %   density           (kg/m^3)
@@ -13,10 +9,7 @@ classdef AtmosphereModel
     %   dynamicViscosity  (Pa*s)
     %   layerIndex        (1 to 7)
     %
-    % Reference: U.S. Standard Atmosphere, 1976.
-    %
-    % This model does not include winds, plasma, or high-temperature
-    % chemical nonequilibrium effects.
+    % This model does not include winds, plasma, or high-temperature chemical nonequilibrium effects.
 
     methods(Static)
 

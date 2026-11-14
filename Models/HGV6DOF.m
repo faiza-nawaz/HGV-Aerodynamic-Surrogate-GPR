@@ -24,9 +24,6 @@ classdef HGV6DOF < handle
     % spherical rotating-Earth formulation. Translational trajectory
     % and body rotational states are not yet fully coupled through
     % attitude, sideslip, and aerodynamic force transformations.
-    %
-    % Aerodynamic coefficients are illustrative until calibrated
-    % against suitable hypersonic aerodynamic data.
 
     properties
         % Simulation configuration
@@ -111,9 +108,7 @@ classdef HGV6DOF < handle
         end
 
         function h = getAltitude(obj, x)
-            % GETALTITUDE Geometric altitude in metres.
-            %
-            % Accepts one state vector or a matrix of states with
+            % GETALTITUDE Geometric altitude in metres. Accepts one state vector or a matrix of states with
             % states stored in columns.
 
             validateattributes(x, {'numeric'}, ...

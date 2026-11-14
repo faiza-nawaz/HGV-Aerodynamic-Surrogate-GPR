@@ -1,10 +1,7 @@
 
 classdef FlexiblePhysicsConstrainedGPR < handle
     % FlexiblePhysicsConstrainedGPR
-    %
-    % Two-input aerodynamic residual GPR with monotonic
-    % projection over a specified angle-of-attack grid.
-    %
+    % Two-input aerodynamic residual GPR with monotonic projection over a specified angle-of-attack grid.
     % Vehicle: CAV-L or CAV-H
     %
     % Inputs:
@@ -18,11 +15,7 @@ classdef FlexiblePhysicsConstrainedGPR < handle
     %   CD > 0
     %   dCL/dalpha >= 0
     %   dCD/dalpha >= 0
-    %
-    % Requires:
     %   Statistics and Machine Learning Toolbox
-    %
-    % IMPORTANT:
     %   predict() projects the complete set of supplied
     %   angles independently for each Mach value.
     %   Predictions may therefore depend on the query grid.
@@ -176,13 +169,9 @@ classdef FlexiblePhysicsConstrainedGPR < handle
 
             %% Monotonic projection
             %
-            % Each Mach value is treated separately.
-            % Sort the corresponding alpha values.
-            % Apply cumulative maximum to enforce
-            % nondecreasing CL and CD.
-            %
-            % This is a simple feasible projection,
-            % not a minimum-distance isotonic regression.
+            % Each Mach value is treated separately. Sort the corresponding alpha values.
+            % Apply cumulative maximum to enforce nondecreasing CL and CD.
+            % This is a simple feasible projection, not a minimum-distance isotonic regression.
 
             uniqueMach = unique(M);
 

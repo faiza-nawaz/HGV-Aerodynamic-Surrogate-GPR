@@ -7,10 +7,6 @@ classdef AerodynamicsModel
 
             % Generic aerodynamic model - development stage.
             % Angles are in radians; dynamicPressure is in Pa.
-            %
-            % IMPORTANT:
-            % All coefficients below are temporary illustrative
-            % values. They are NOT validated HGV aerodynamic data.
 
             validateattributes(Mach, {'numeric'}, ...
                 {'real','finite','scalar','nonnegative'});

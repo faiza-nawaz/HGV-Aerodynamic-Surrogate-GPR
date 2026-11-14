@@ -60,9 +60,7 @@ classdef Ma2025DFSSurrogate < handle
 
             X = [Mach, alphaDeg];
 
-            % ======================================
             % Stage 1: Regression surrogate
-            % ======================================
 
             obj.regressionCL = fitrsvm( ...
                 X, CL, ...
@@ -80,18 +78,15 @@ classdef Ma2025DFSSurrogate < handle
             CL_stage1 = predict(obj.regressionCL, X);
             CD_stage1 = predict(obj.regressionCD, X);
 
-            % ======================================
+        
             % Stage 2: Residual correction
-            % ======================================
+
 
             errorCL = CL - CL_stage1;
             errorCD = CD - CD_stage1;
 
-            % GPR with near-interpolating noise setting
-            % to model local residual structure.
-            %
-            % Note: GPR remains a probabilistic regression
-            % model; exact interpolation is not guaranteed.
+            % GPR with near-interpolating noise setting to model local residual structure.
+            % Note: GPR remains a probabilistic regression model; exact interpolation is not guaranteed.
 
             sigmaCL = max(std(errorCL) * 0.01, 1e-6);
             sigmaCD = max(std(errorCD) * 0.01, 1e-6);

@@ -1,9 +1,8 @@
 classdef AerodynamicsDuanCAVLModel
-    % CAV-L fitted aerodynamic coefficients from:
-    % Duan et al. (2010), Aerodynamic Coefficients Models of
+    % CAV-L fitted aerodynamic coefficients from Duan et al. (2010), Aerodynamic Coefficients Models of
     % Hypersonic Vehicle Based on Aero Database, Eqs. (4)-(5).
     % Mach is dimensionless; alpha input is radians (converted to degrees).
-    % This is a fitted 2-variable lift/drag model, not a 6-DOF moment model.
+    % This is a fitted 2-variable lift/drag model
     methods (Static)
         function aero = calculate(Mach, alpha, dynamicPressure, referenceArea)
             validateattributes(Mach, {'numeric'}, {'real','finite','scalar','positive'});

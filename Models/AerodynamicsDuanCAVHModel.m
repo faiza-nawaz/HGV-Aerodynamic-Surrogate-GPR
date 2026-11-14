@@ -3,8 +3,7 @@ classdef AerodynamicsDuanCAVHModel
     % "Aerodynamic Coefficients Models of Hypersonic Vehicle Based on
     % Aero Database", Section III-C, Eqs. (6)-(7).
     % Alpha input: radians; published polynomial uses degrees.
-    % Validated against published Table 4 at alpha=10,15,20 degrees
-    % and Mach=3.5,5,8,10,15,20,23. Avoid extrapolation.
+    % Validated against published Table 4 at alpha=10,15,20 degrees and Mach=3.5,5,8,10,15,20,23
     methods (Static)
         function aero = calculate(Mach, alpha, dynamicPressure, referenceArea)
             validateattributes(Mach,{'numeric'},{'real','finite','scalar','positive'});

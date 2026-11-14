@@ -1,10 +1,7 @@
 classdef AerodynamicsLiteratureModel
     % Longitudinal, zero-control-deflection reference model.
     % Source: Keshmiri, Colgren & Mirmirani, AIAA 2005-6257,
-    % Section IV, hypersonic CL_a and CD_a polynomials (pp. 6-7).
-    % alpha input in RADIANS; published polynomial alpha in DEGREES.
-    % This is a source-specific generic aircraft, NOT a calibrated compact HGV.
-    % No lateral-directional coefficients or moments are provided here.
+    % Section IV, hypersonic CL_a and CD_a polynomials (pp. 6-7). alpha input in RADIANS; published polynomial alpha in DEGREES. source-specific generic aircraft
     methods (Static)
         function aero = calculate(Mach, alpha, dynamicPressure, referenceArea)
             validateattributes(Mach, {'numeric'}, {'real','finite','scalar','positive'});

@@ -1,9 +1,7 @@
 
 classdef IEEE_Sun2026_AerodynamicModel
     % Aerodynamic force and moment relationships based on
-    % Sun et al. (2026), IEEE Sensors Journal.
-    %
-    % This class implements the aerodynamic relationships,
+    % Sun et al. (2026), IEEE Sensors Journal. This class implements the aerodynamic relationships,
     % not the trained PINN or fitted coefficient database.
 
     methods (Static)
