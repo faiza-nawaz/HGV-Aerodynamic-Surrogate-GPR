@@ -50,10 +50,10 @@ Additional toolbox dependencies may apply to individual scripts.
 
 ## Key References 
 
--Y. Cheng, S. Tang, S. Lyu, M. Wu, and H. Qiao, “Aerodynamic statistics based trajectory estimation of hypersonic maneuvering target,” IEEE Access, vol. 8, pp. 227 642–227 656, 2020
--J. Ren, X. Wu, Y. Liu, F. Ni, Y. Bo, and C. Jiang, “Long-term trajectory prediction of hypersonic glide vehicle based on physics-
+- Y. Cheng, S. Tang, S. Lyu, M. Wu, and H. Qiao, “Aerodynamic statistics based trajectory estimation of hypersonic maneuvering target,” IEEE Access, vol. 8, pp. 227 642–227 656, 2020
+- J. Ren, X. Wu, Y. Liu, F. Ni, Y. Bo, and C. Jiang, “Long-term trajectory prediction of hypersonic glide vehicle based on physics-
 informed transformer,” IEEE Transactions on Aerospace and Electronic Systems, vol. 59, no. 6, pp. 9551–9561, 2023
--G. Duan, Y. Sun, M. Zhang, Z. Zhang, and X. Gao, “Aerodynamic coefficients models of hypersonic vehicle based on aero database,” in 2010 First International Conference on Pervasive Computing, Signal Processing and Applications. IEEE, 2010, pp. 1001–1004
+- G. Duan, Y. Sun, M. Zhang, Z. Zhang, and X. Gao, “Aerodynamic coefficients models of hypersonic vehicle based on aero database,” in 2010 First International Conference on Pervasive Computing, Signal Processing and Applications. IEEE, 2010, pp. 1001–1004
 
 ## Research Status
 
