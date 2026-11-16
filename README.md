@@ -56,8 +56,5 @@ informed transformer,” IEEE Transactions on Aerospace and Electronic Systems, 
 - G. Duan, Y. Sun, M. Zhang, Z. Zhang, and X. Gao, “Aerodynamic coefficients models of hypersonic vehicle based on aero database,” in 2010 First International Conference on Pervasive Computing, Signal Processing and Applications. IEEE, 2010, pp. 1001–1004
 
 ## Research Status
-
-**Active research development.**
-
-Current results are based on the implemented models and internal computational evaluations. 
+ ongoing
 
